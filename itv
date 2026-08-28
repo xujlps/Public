@@ -349,7 +349,11 @@ http://192.168.3.88:35455/douyin/rid/50828500437?from_search=true(?stream=hls)
 http://192.168.3.88:35455/douyin/rid/296728101980?from_search=true(?stream=hls)
 #EXTINF:-4 tvg-id="江苏卫视" tvg-name="江苏卫视"  group-title="直播",江苏卫视
 http://192.168.3.88:35455/douyin/rid/417926571322?from_search=true(?stream=hls)
-#EXTINF:-5 tvg-id="汽水音乐APP" tvg-name="汽水音乐APP"  group-title="直播", 汽水音乐APP
+#EXTINF:-5 tvg-id="汽水音乐APP" tvg-name="汽水音乐APP"  group-title="直播",汽水音乐APP
 http://192.168.3.88:35455/douyin/rid/875402591878?from_search=true(?stream=hls)
+#EXTINF:-5 tvg-name="虎牙斯诺克"  group-title="直播",虎牙斯诺克
+http://192.168.3.88:35455/huya/880214
+#EXTINF:-5 tvg-name="龙3木"  group-title="直播",龙3木
+http://192.168.3.88:35455/huya/26245146
 #EXTINF:-5 tvg-id="Apple TV 4K杜比视界 F1" tvg-name="Apple TV 4K杜比视界 F1"  group-title="直播", Apple TV 4K杜比视界 F1
 http://82.156.243.185:55221/appletvf1.m3u8
