@@ -347,6 +347,8 @@ http://192.168.3.88:35455/douyin/rid/282773369501?from_search=true(?stream=hls)
 http://192.168.3.88:35455/douyin/rid/50828500437?from_search=true(?stream=hls)
 #EXTINF:-2 tvg-id="CCTV2" tvg-name="CCTV2"  group-title="直播",CCTV2
 http://192.168.3.88:35455/douyin/rid/296728101980?from_search=true(?stream=hls)
+#EXTINF:-1 tvg-name="CCTV3" group-title="直播",CCTV3
+http://192.168.3.88:35455/douyin/uid/1027321223
 #EXTINF:-4 tvg-id="江苏卫视" tvg-name="江苏卫视"  group-title="直播",江苏卫视
 http://192.168.3.88:35455/douyin/rid/417926571322?from_search=true(?stream=hls)
 #EXTINF:-5 tvg-id="汽水音乐APP" tvg-name="汽水音乐APP"  group-title="直播",汽水音乐APP
