@@ -359,5 +359,3 @@ http://192.168.3.88:35455/huya/880214
 http://192.168.3.88:35455/huya/26245146
 #EXTINF:-5 tvg-name="乐一解说"  group-title="直播",乐一解说
 http://192.168.3.88:35455/huya/29385237
-#EXTINF:-5 tvg-id="Apple TV 4K杜比视界 F1" tvg-name="Apple TV 4K杜比视界 F1"  group-title="直播", Apple TV 4K杜比视界 F1
-http://82.156.243.185:55221/appletvf1.m3u8
