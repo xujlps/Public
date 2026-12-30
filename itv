@@ -159,8 +159,6 @@ rtp://239.49.1.99:8000
 rtp://239.49.1.102:8000
 #EXTINF:-1 tvg-name="江西卫视" tvg-logo="https://gitlab.com/tangxl0604/iptv/raw/main/tvlogo/Jiangxi4K.png" group-title="IPTV超清",江西卫视4K(SDR)-25FPS
 rtp://239.49.1.101:8000
-#EXTINF:-1 tvg-name="江苏IPTV" tvg-logo="" group-title="IPTV超清",江苏IPTV4K(HDR)-50FPS
-rtp://239.49.8.38:8000
 
 #EXTINF:-66 tvg-name="重庆卫视" group-title="IPTV卫视",重庆卫视
 rtp://239.49.8.57:9830
